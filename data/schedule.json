@@ -1,16 +1,16 @@
 {
   "schema_version": 1,
   "group": "БТб-3101-03-00",
-  "generated_at": "2026-12-03T19:37:41.598034+00:00",
-  "checked_at": "2026-12-04T10:19:12.982647+00:00",
+  "generated_at": "2026-12-04T19:46:10.707978+00:00",
+  "checked_at": "2026-12-04T19:46:10.707978+00:00",
   "source": {
     "page_url": "https://old.vyatsu.ru/studentu-1/spravochnaya-informatsiya/raspisanie-zanyatiy-dlya-studentov.html",
     "pdf_url": "https://old.vyatsu.ru/reports/schedule/Group/26729_1_23112026_06122026.pdf",
-    "pdf_sha256": "4a52e819d7c84bd0fefab6455dd4877d601a6de453ac09cc9f20128f7b22b4ba",
+    "pdf_sha256": "045b25d37441ed996fbf7e7fd2e4e4135910e12a1b67a29f0fe08c93a13b8ea5",
     "pdfs": [
       {
         "pdf_url": "https://old.vyatsu.ru/reports/schedule/Group/26729_1_23112026_06122026.pdf",
-        "pdf_sha256": "4a52e819d7c84bd0fefab6455dd4877d601a6de453ac09cc9f20128f7b22b4ba",
+        "pdf_sha256": "045b25d37441ed996fbf7e7fd2e4e4135910e12a1b67a29f0fe08c93a13b8ea5",
         "published_start": "2026-11-23",
         "published_end": "2026-12-06",
         "schedule_start": "2026-11-23",
@@ -18,7 +18,7 @@
       },
       {
         "pdf_url": "https://old.vyatsu.ru/reports/schedule/Group/26729_1_07122026_20122026.pdf",
-        "pdf_sha256": "acf9d9da31c4e9a0c6fa82adcdfd115e5ec9f26ed387081b21afa0e3ca1ffef5",
+        "pdf_sha256": "2eb372ddac314f8e32a8411ec6b2230cc8ceeeb8d6b626f0e93d1da1fd525a4d",
         "published_start": "2026-12-07",
         "published_end": "2026-12-20",
         "schedule_start": "2026-12-07",
