@@ -1,16 +1,16 @@
 {
   "schema_version": 1,
   "group": "БТб-3101-03-00",
-  "generated_at": "2026-12-14T01:59:20.334755+00:00",
-  "checked_at": "2026-12-14T01:59:20.334755+00:00",
+  "generated_at": "2026-12-15T14:06:05.683459+00:00",
+  "checked_at": "2026-12-15T14:06:05.683459+00:00",
   "source": {
     "page_url": "https://old.vyatsu.ru/studentu-1/spravochnaya-informatsiya/raspisanie-zanyatiy-dlya-studentov.html",
     "pdf_url": "https://old.vyatsu.ru/reports/schedule/Group/26729_1_07122026_20122026.pdf",
-    "pdf_sha256": "f2d3580f65500cc572e845a3d3f777d1178e4d1ed4f0e05f33853e0f074dab87",
+    "pdf_sha256": "e789847d10a12855a620c69eabb50ddb458edcabf3e6ab5f5d20826fe51c0004",
     "pdfs": [
       {
         "pdf_url": "https://old.vyatsu.ru/reports/schedule/Group/26729_1_07122026_20122026.pdf",
-        "pdf_sha256": "f2d3580f65500cc572e845a3d3f777d1178e4d1ed4f0e05f33853e0f074dab87",
+        "pdf_sha256": "e789847d10a12855a620c69eabb50ddb458edcabf3e6ab5f5d20826fe51c0004",
         "published_start": "2026-12-07",
         "published_end": "2026-12-20",
         "schedule_start": "2026-12-07",
@@ -410,6 +410,28 @@
           "raw": "Инженерная и компьютерная графика Практическое занятие Зонов А.В. 1-601",
           "start": "11:45",
           "end": "13:15"
+        },
+        {
+          "subject": "Нормативно-правовые аспекты регулирования оборота лекарственных средств",
+          "type": "Лекция",
+          "teacher": "Старкова Е.В.",
+          "room": "1-530",
+          "subgroup": null,
+          "stream_code": null,
+          "raw": "Нормативно-правовые аспекты регулирования оборота лекарственных средств Лекция Старкова Е.В. 1-530",
+          "start": "14:00",
+          "end": "15:30"
+        },
+        {
+          "subject": "Нормативно-правовые аспекты регулирования оборота лекарственных средств",
+          "type": "Практическое занятие",
+          "teacher": "Старкова Е.В.",
+          "room": "1-530",
+          "subgroup": null,
+          "stream_code": null,
+          "raw": "Нормативно-правовые аспекты регулирования оборота лекарственных средств Практическое занятие Старкова Е.В. 1-530",
+          "start": "15:45",
+          "end": "17:15"
         }
       ]
     },
