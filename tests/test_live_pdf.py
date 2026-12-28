@@ -1,5 +1,7 @@
 from datetime import date
-import httpx
+import json
+from pathlib import Path
+from unittest.mock import MagicMock, patch
 
 from vyatsu_schedule import PeriodLink, parse_pdf
 
@@ -12,11 +14,17 @@ def test_current_pdf_layout() -> None:
         date(2026, 9, 1),
         date(2026, 9, 13),
     )
-    response = httpx.get(period.url, follow_redirects=True, timeout=40)
-    response.raise_for_status()
-    pdf_bytes = response.content
-    assert pdf_bytes.startswith(b"%PDF")
-    days = parse_pdf(pdf_bytes, period=period)
+    tables = json.loads(Path(__file__).with_name("september_tables.json").read_text(encoding="utf-8"))
+    assert tables[0][0][0] == "День"
+    tables[0].insert(0, ["УТВЕРЖДАЮ\nРАСПИСАНИЕ", None, None])
+    pages = []
+    for table in tables:
+        page = MagicMock()
+        page.extract_table.return_value = table
+        pages.append(page)
+    with patch("vyatsu_schedule.parser.pdfplumber.open") as opened:
+        opened.return_value.__enter__.return_value.pages = pages
+        days = parse_pdf(b"fixture", period=period)
     assert len(days) == 14
     assert days[1]["date"] == "2026-09-01"
     assert [lesson["subject"] for lesson in days[1]["lessons"]] == [

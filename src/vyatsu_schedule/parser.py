@@ -294,6 +294,12 @@ def parse_pdf(
             table = page.extract_table()
             if not table:
                 continue
+            # A page-wide merged cell may duplicate the whole page before the header.
+            if (len(table) > 1 and len(table[1]) >= 2
+                    and _clean_cell(table[1][0]) == "День"
+                    and _clean_cell(table[1][1]) == "Интервал"
+                    and all(not cell for cell in table[0][1:])):
+                table = table[1:]
             for row in table:
                 if len(row) < 3:
                     continue

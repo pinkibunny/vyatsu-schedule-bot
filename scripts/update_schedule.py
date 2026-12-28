@@ -4,6 +4,7 @@ from __future__ import annotations
 import argparse
 import json
 import sys
+import time
 from datetime import date, datetime, timezone
 from pathlib import Path
 from zoneinfo import ZoneInfo
@@ -33,6 +34,19 @@ def parse_args() -> argparse.Namespace:
     return parser.parse_args()
 
 
+def fetch(client: httpx.Client, url: str) -> httpx.Response:
+    for delay in (3, 10, 0):
+        try:
+            response = client.get(url)
+            if response.status_code not in (429, 500, 502, 503, 504) or not delay:
+                response.raise_for_status()
+                return response
+        except httpx.TransportError:
+            if not delay:
+                raise
+        time.sleep(delay)
+
+
 def main() -> int:
     args = parse_args()
     headers = {"User-Agent": "VyatSU-Schedule-Bot/0.1 (+student hobby project)"}
@@ -41,8 +55,7 @@ def main() -> int:
         follow_redirects=True,
         timeout=40,
     ) as client:
-        page_response = client.get(args.page_url)
-        page_response.raise_for_status()
+        page_response = fetch(client, args.page_url)
         periods = discover_period_links(
             page_response.text,
             group=args.group,
@@ -51,8 +64,7 @@ def main() -> int:
         selected_periods = select_periods(periods, args.target_date, limit=2)
         schedules = []
         for period in selected_periods:
-            pdf_response = client.get(period.url)
-            pdf_response.raise_for_status()
+            pdf_response = fetch(client, period.url)
             if not pdf_response.content.startswith(b"%PDF"):
                 raise ValueError(f"Сервер ВятГУ вернул не PDF: {period.url}")
             schedules.append(
