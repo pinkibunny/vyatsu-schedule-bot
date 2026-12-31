@@ -1,16 +1,16 @@
 {
   "schema_version": 1,
   "group": "БТб-3101-03-00",
-  "generated_at": "2026-12-30T10:54:06.091866+00:00",
-  "checked_at": "2026-12-30T10:54:06.091866+00:00",
+  "generated_at": "2026-12-31T08:00:12.444721+00:00",
+  "checked_at": "2026-12-31T08:00:12.444721+00:00",
   "source": {
     "page_url": "https://old.vyatsu.ru/studentu-1/spravochnaya-informatsiya/raspisanie-zanyatiy-dlya-studentov.html",
     "pdf_url": "https://old.vyatsu.ru/reports/schedule/Group/26729_1_21122026_03012027.pdf",
-    "pdf_sha256": "a133ef310bd67d835f76f1ef4113069d7b91bcde6cca2bb0995ad16ec93bf1b5",
+    "pdf_sha256": "0013f561599283a180d5e09a711aa2c3ee0a4b879d0e87d35b98aa7293c15ba0",
     "pdfs": [
       {
         "pdf_url": "https://old.vyatsu.ru/reports/schedule/Group/26729_1_21122026_03012027.pdf",
-        "pdf_sha256": "a133ef310bd67d835f76f1ef4113069d7b91bcde6cca2bb0995ad16ec93bf1b5",
+        "pdf_sha256": "0013f561599283a180d5e09a711aa2c3ee0a4b879d0e87d35b98aa7293c15ba0",
         "published_start": "2026-12-21",
         "published_end": "2027-01-03",
         "schedule_start": "2026-12-21",
